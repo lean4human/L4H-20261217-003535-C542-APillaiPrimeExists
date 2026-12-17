@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003535-C542-APillaiPrimeExists",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "141f1cc31d68e6ba283321170d1eb686b6eefd002e49bf3128957ea440f191c8",
+      "source": {
+        "revision": "ae37360acecef6bd9e456a09f309e9423b6972c7",
+        "path": "README.md",
+        "sha256": "6f87bffd23bfd7ef7f6b2b0824c7dd3e23549fa6c5286d2ed0459f7a105d6deb",
+        "authors": [
+          "S. S. Pillai"
+        ],
+        "locator": "Question 1490, page 230, as reproduced on page 554, Section 1, Problem 1.1 of Hardy and Subbarao.",
+        "prior_credit": "Pillai posed the universal question. S. Chowla answered it by exhibiting the prime 23 with either factorial index 14 or 18, giving a positive answer to the existence formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Pillai asked whether every prime divisor of $m!+1$ is congruent to $1$ modulo $m$ for every positive integer $m$. Is there a counterexample consisting of a positive integer $m$ and a prime $p$ such that\n\n$$\np\\mid(m!+1)\\qquad\\text{and}\\qquad p\\not\\equiv 1\\pmod m\n$$",
+          "title": "Existence of a Pillai prime (Pillai’s Question 1490)",
+          "value": "The proposition captures the existence of an explicit exception to Pillai’s original universal question."
+        },
+        "zh": {
+          "statement": "皮莱问，对每个正整数 $m$，$m!+1$ 的每个素因子是否都模 $m$ 余 $1$。用反例的存在性来表达这个问题，是否存在正整数 $m$ 和素数 $p$，使得\n\n$$\np\\mid(m!+1),\\qquad p\\not\\equiv 1\\pmod m\n$$",
+          "title": "是否存在皮莱素数（皮莱第 1490 题）",
+          "value": "命题刻画皮莱原全称问句是否有反例。可用一个具体的正整数和素数来证明存在性。"
+        }
+      }
+    }
+  }
 }
